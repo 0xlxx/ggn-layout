@@ -66,7 +66,7 @@ jobs:
         with:
           bun-version: 1.3.14
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           # 用与发布一致的 Node/npm 打包, 避免「CI 绿而 release 红」.
           node-version: 24
@@ -130,7 +130,7 @@ jobs:
         with:
           name: package-tarball
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           # Trusted Publishing (OIDC) 需要 npm CLI ≥ 11.5.1；Node 24 自带 npm 11.
           node-version: 24
